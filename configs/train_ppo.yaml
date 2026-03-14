@@ -1,0 +1,15 @@
+seed: 42
+
+train:
+  total_timesteps: 200000
+  eval_every_steps: 20000
+  save_path: "data/results/models/local_ppo_cell0.zip"
+
+ppo:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 256
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01

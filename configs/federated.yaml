@@ -1,0 +1,15 @@
+seed: 42
+
+federated:
+  rounds: 20
+  local_timesteps_per_round: 15000
+  save_global_path: "data/results/models/fed_global.zip"
+
+ppo:
+  learning_rate: 0.0003
+  n_steps: 1024
+  batch_size: 256
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
